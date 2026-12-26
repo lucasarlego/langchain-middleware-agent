@@ -63,7 +63,8 @@ agent/
 - **`block_password` does not call the model.** The message is replaced in the history and the answer costs no tokens.
 - **The hooks around tools are async.** Run the agent with `ainvoke` or `astream`.
 
-This is a study project. In a real system, the role comes from the login, not from a code typed in the chat.
+The company, the codes and the data are fictional. In production, take the role from the login, not from a code typed in the
+chat.
 
 ## License
 

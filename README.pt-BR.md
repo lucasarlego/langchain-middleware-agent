@@ -64,7 +64,7 @@ agent/
 - **O `block_password` não chama o modelo.** A mensagem é trocada no histórico, e a resposta não gasta tokens.
 - **Os ganchos em volta das ferramentas são assíncronos.** Rode o agente com `ainvoke` ou `astream`.
 
-É um projeto de estudo. Em um sistema real, o perfil vem do login, não de um código digitado no chat.
+A empresa, os códigos e os dados são fictícios. Em produção, o perfil deve vir do login, não de um código digitado no chat.
 
 ## Licença
 
